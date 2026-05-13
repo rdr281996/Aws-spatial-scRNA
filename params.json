@@ -1,0 +1,13 @@
+{
+    "scrna_h5": "s3://spatial-new/scRNA/input/GSM6998342_UHB2009-18B_filtered_feature_bc_matrix.h5",
+
+    "tissue_image": "s3://spatial-new/scRNA/image/breastcancer.tif",
+
+    "expression_matrix": "s3://spatial-new/scRNA/image/expressionmatrix.h5",
+
+    "spatial_coordinates": "s3://spatial-new/scRNA/image/tissue_positions_list.csv",
+
+    "marker_csv": "s3://spatial-new/scRNA/image/epithelial_marker_genes.csv",
+
+    "outdir": "s3://spatial-new/results/"
+}

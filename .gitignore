@@ -1,0 +1,12 @@
+.nextflow*
+work/
+results/
+*.log
+*.trace
+*.html
+*.png
+*.tif
+*.h5ad
+*.npy
+.env
+.DS_Store
